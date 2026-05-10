@@ -1,0 +1,266 @@
+﻿:root {
+  color-scheme: dark;
+  --bg: #d7d7ff;
+  --panel: #eef0ff;
+  --panel-strong: #c6c8ff;
+  --surface: #1b1f5f;
+  --surface-strong: #13185d;
+  --text: #111222;
+  --muted: #3b4070;
+  --accent: #1b1f5f;
+  --accent-bright: #262eca;
+  --button: #151b6a;
+  --button-hover: #10154f;
+}
+
+/* Hide portfolio section and unify cool feature cards */
+#portfolio,
+.portfolio,
+section#portfolio,
+section.portfolio,
+.portfolio-section,
+.portfolio-item,
+.nav-link[href*="portfolio"],
+nav a[href*="portfolio"] {
+  display: none !important;
+}
+
+.cool-feature,
+.feature,
+.feature-card,
+.card,
+.cool-feature .feature-card {
+  background: #ffffff;
+  border-radius: 22px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+  padding: 1.8rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cool-feature:hover,
+.feature:hover,
+.feature-card:hover,
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.12);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background: radial-gradient(circle at top, rgba(30, 48, 156, 0.15), transparent 35%),
+    linear-gradient(180deg, #eff0ff 0%, #d7d7ff 100%);
+  color: var(--text);
+}
+
+body {
+  line-height: 1.65;
+}
+
+.page-shell {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 1.25rem 2rem;
+}
+
+.site-header {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.25rem 1rem;
+  margin-bottom: 1.25rem;
+  background: var(--surface);
+  color: white;
+  border-radius: 0 0 1rem 1rem;
+}
+
+.logo {
+  font-size: 1.3rem;
+  font-weight: 800;
+}
+
+.main-nav {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1.25rem;
+}
+
+.main-nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.hero {
+  padding: 2rem 1.25rem;
+  background: rgba(27, 31, 95, 0.09);
+  border-radius: 1.25rem;
+}
+
+.hero-copy {
+  padding: 1rem;
+}
+
+.eyebrow {
+  margin: 0 0 1rem;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--accent);
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: clamp(2.2rem, 4vw, 3.5rem);
+  line-height: 1.02;
+}
+
+.hero p {
+  margin: 1rem 0 1.5rem;
+  max-width: 42rem;
+  color: var(--muted);
+}
+
+.cta-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.95rem 1.4rem;
+  border-radius: 0.75rem;
+  background: var(--button);
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.cta-button:hover {
+  background: var(--button-hover);
+}
+
+.hero-box {
+  display: grid;
+  gap: 1rem;
+  padding: 1rem;
+}
+
+.hero-card {
+  background: transparent;
+  border-radius: 1rem;
+  padding: 1.25rem;
+  box-shadow: 0 16px 35px rgba(22, 32, 107, 0.08);
+}
+
+.hero-card h2 {
+  margin: 0 0 0.75rem;
+  color: var(--accent-bright);
+}
+
+.features,
+.portfolio {
+  margin-top: 2rem;
+  display: grid;
+  gap: 1rem;
+}
+
+.features {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.feature-card {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 1rem;
+  padding: 1.5rem;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.06);
+}
+
+.feature-card h3,
+.cool-feature h3 {
+  margin-top: 0;
+  color: #1e40ff;
+}
+
+.section-header {
+  padding: 1.25rem 1rem 0;
+}
+
+.section-header h2 {
+  margin: 0 0 0.5rem;
+  font-size: 2rem;
+}
+
+.section-header p {
+  margin: 0;
+  color: var(--muted);
+  max-width: 43rem;
+}
+
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.portfolio-card {
+  background: transparent;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.portfolio-tag {
+  display: inline-flex;
+  margin-bottom: 0.9rem;
+  padding: 0.45rem 0.85rem;
+  border-radius: 999px;
+  background: rgba(27, 31, 95, 0.08);
+  color: var(--accent);
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.portfolio-card h3 {
+  margin: 0 0 0.75rem;
+}
+
+@media (max-width: 920px) {
+  .features,
+  .portfolio-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .site-header {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .main-nav {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 620px) {
+  .page-shell {
+    padding: 0 1rem 1.5rem;
+  }
+
+  .site-header {
+    padding: 1rem;
+  }
+
+  .hero {
+    padding: 1.25rem;
+  }
+
+  .cta-button {
+    width: 100%;
+  }
+}
