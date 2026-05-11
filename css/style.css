@@ -1,4 +1,4 @@
-﻿:root {
+:root {
   color-scheme: dark;
   --bg: #d7d7ff;
   --panel: #eef0ff;
@@ -19,9 +19,7 @@
 section#portfolio,
 section.portfolio,
 .portfolio-section,
-.portfolio-item,
-.nav-link[href*="portfolio"],
-nav a[href*="portfolio"] {
+.portfolio-item {
   display: none !important;
 }
 
@@ -70,9 +68,10 @@ body {
 }
 
 .site-header {
-  display: grid;
-  grid-template-columns: auto 1fr;
+  display: flex;
+  justify-content: space-between;
   align-items: center;
+  flex-wrap: wrap;
   gap: 1rem;
   padding: 1.25rem 1rem;
   margin-bottom: 1.25rem;
@@ -96,6 +95,7 @@ body {
   color: white;
   text-decoration: none;
   font-weight: 500;
+  font-size: 0.98rem;
 }
 
 .hero {
@@ -237,7 +237,7 @@ body {
   }
 
   .site-header {
-    grid-template-columns: 1fr;
+    flex-direction: column;
     text-align: center;
   }
 
@@ -263,4 +263,13 @@ body {
   .cta-button {
     width: 100%;
   }
+
+  .logo {
+    font-size: 1.1rem;
+  }
+
+  .main-nav a {
+    font-size: 0.9rem;
+  }
 }
+
