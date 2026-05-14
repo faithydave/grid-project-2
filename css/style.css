@@ -68,11 +68,10 @@ body {
 }
 
 .site-header {
-  display: flex;
-  justify-content: space-between;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
   align-items: center;
-  flex-wrap: wrap;
-  gap: 1rem;
+  gap: 2rem;
   padding: 1.25rem 1rem;
   margin-bottom: 1.25rem;
   background: var(--surface);
@@ -83,12 +82,14 @@ body {
 .logo {
   font-size: 1.3rem;
   font-weight: 800;
+  grid-column: 1;
 }
 
 .main-nav {
-  display: flex;
-  justify-content: flex-end;
+  display: grid;
+  grid-template-columns: auto auto auto;
   gap: 1.25rem;
+  grid-column: 3;
 }
 
 .main-nav a {
@@ -167,9 +168,6 @@ body {
   margin-top: 2rem;
   display: grid;
   gap: 1rem;
-}
-
-.features {
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
@@ -272,4 +270,3 @@ body {
     font-size: 0.9rem;
   }
 }
-
